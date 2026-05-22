@@ -1,0 +1,7 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Garys Hugo Project'
+theme = 'ananke'
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
